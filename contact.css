@@ -1,0 +1,58 @@
+body{
+    background-image: url('ChatGPT Image Nov 3, 2025, 10_05_43 AM.png');
+}
+.cont1{
+    transition: color;
+    transition: font-size;
+    transition-duration: 3s;
+    transition-timing-function: ease-in;
+}
+.cont1:hover{
+    color:rgb(246, 49, 0);
+    font-size: 18px;
+    
+}
+.cont2{
+    transition: color;
+    transition: font-size;
+    transition-duration: 3s;
+    transition-timing-function: ease-in;
+}
+.cont2:hover{
+    color:rgb(241, 5, 233);
+    font-size: 18px;
+    
+}
+.cont3{
+    transition: color;
+    transition: font-size;
+    transition-duration: 3s;
+    transition-timing-function: ease-in;
+}
+.cont3:hover{
+    color:rgb(14, 7, 232);
+    font-size: 18px;
+    
+}
+.cont4{
+    transition: color;
+    transition: font-size;
+    transition-duration: 3s;
+    transition-timing-function: ease-in;
+}
+.cont4:hover{
+    color:rgb(246, 0, 0);
+    font-size: 18px;
+    
+}
+.cont5{
+    transition: color;
+    transition: font-size;
+    transition-duration: 3s;
+    transition-timing-function: ease-in;
+}
+.cont5:hover{
+    color:rgb(0, 51, 255);
+    font-size: 18px;
+    
+}

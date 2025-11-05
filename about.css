@@ -1,0 +1,14 @@
+p{
+    font-size: 20px;
+}
+body{
+    background-image: url('ChatGPT Image Nov 3, 2025, 10_12_01 AM.png');
+}
+.cont1{
+    transition: color;
+    transition-duration: 3s;
+    transition-timing-function: ease-in;
+}
+.cont1:hover{
+    color:rgb(3, 35, 243);
+}

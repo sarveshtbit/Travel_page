@@ -1,0 +1,54 @@
+body{
+    background-image: url('a fresh travel-theme.png');
+    background-repeat: no-repeat;
+    background-size: 2250px;
+
+}
+a{
+    font-size: 28px;
+}
+.cont1{
+    transition: color;
+    transition-duration: 3s;
+    transition-timing-function:ease-in;
+
+}
+.cont1:hover{
+    color:red;
+}
+.cont2{
+    transition: color;
+    transition-duration: 3s;
+    transition-timing-function:ease-in;
+
+}
+.cont2:hover{
+    color:red;
+}
+.cont3{
+    transition: color;
+    transition-duration: 3s;
+    transition-timing-function:ease-in;
+
+}
+.cont3:hover{
+    color:red;
+}
+.cont4{
+    transition: color;
+    transition-duration: 3s;
+    transition-timing-function:ease-in;
+
+}
+.cont4:hover{
+    color:red;
+}
+.cont5{
+    transition: color;
+    transition-duration: 3s;
+    transition-timing-function:ease-in;
+
+}
+.cont5:hover{
+    color:red;
+}

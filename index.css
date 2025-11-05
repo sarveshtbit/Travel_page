@@ -1,0 +1,39 @@
+.cat1{
+font-size: 48px;
+}
+.cat2{
+font-size: 48px;
+}
+.cat3{
+font-size: 48px;
+}
+.cat4{
+font-size: 48px;
+}
+.cat5{
+font-size: 48px;
+}
+.container{
+    display: flex;
+    list-style: none;
+    gap: 180px;
+}
+a{
+    text-decoration: none;
+}
+a:hover{
+    color:rgb(20, 246, 43);
+    text-decoration: underline;
+}
+body{
+    background-image: url('ChatGPT Image Nov 3, 2025, 10_56_17 AM.png');
+}
+.cont{
+    font-size: 78px;
+}
+#category{
+    width: 220px;
+}
+#category1{
+    font-size: 78px;
+}

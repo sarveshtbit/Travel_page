@@ -1,0 +1,30 @@
+body{
+    background-image: url('ChatGPT Image Nov 2, 2025, 12_06_45 PM.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+img{
+    width: 150px;
+    height: 150px;
+}
+.cont1{
+   margin-left: 600px;
+   .fade-in{
+    capacity:0;
+    animation: fadeIn 2s ease-in forwards;
+   }
+}
+.cont2{
+   margin-left: 600px;
+}
+.cont3{
+   margin-left: 600px;
+}
+.cont4{
+   margin-left: 600px;
+}
+.cont5{
+   margin-left: 600px;
+}
+
